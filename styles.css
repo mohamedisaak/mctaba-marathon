@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Roboto, sans-serif;
+}
+header {
+  padding: 50px;
+  height: 992px;
+  background-color: rgb(8, 10, 29);
+  color: white;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+  cursor: pointer;
+}
+.logo {
+  display: flex;
+}
+.logo-letter {
+  background-color: rgb(73, 73, 250);
+  width: 40px;
+  height: 40px;
+  /* border: 1px blue solid; */
+  border-radius: 10px;
+  margin-right: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo-letter > p {
+  color: white;
+  font-weight: 800;
+}
+.logo-name {
+  padding: 5px;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 4px;
+}
+.nav-list {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  list-style: none;
+  font-weight: 500;
+  height: 20px;
+  margin-top: 5px;
+}
+.list-8 {
+  color: rgb(6, 212, 130);
+}
+.list-9 {
+  border: 1px solid rgba(111, 108, 108, 0.741);
+  background-color: rgba(155, 167, 179, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  padding: 15px;
+}
+.header-btns {
+  margin-top: 100px;
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 50px;
+}
+.start-date::before {
+  content: "\2022";
+  font-weight: 900;
+  font-size: xx-large;
+  color: aquamarine;
+  padding-right: 5px;
+  margin-top: 10px;
+  /* background-color: aquamarine; */
+}
+.start-date {
+  width: 200px;
+  border-radius: 50px;
+  background-color: rgb(50, 50, 77, 0.5);
+  padding: 12px;
+  color: blue;
+  margin-bottom: 10px;
+  height: fit-content;
+}
+.highschool-btn {
+  background-color: #2f66f5;
+  width: 360px;
+  height: max-content;
+  border-radius: 50px;
+}
+
+.new {
+  background-color: rgb(48, 220, 48);
+  color: white;
+  border-radius: 4px;
+  padding: 4px;
+  display: inline-block;
+  width: max-content;
+  height: fit-content;
+}
